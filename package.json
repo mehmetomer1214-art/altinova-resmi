@@ -1,0 +1,16 @@
+{
+  "name": "altinova-resmi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AltınOva FK Resmi Android uygulaması",
+  "scripts": {
+    "build": "echo Web files are copied to www by the workflow"
+  },
+  "dependencies": {
+    "@capacitor/core": "6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.1",
+    "@capacitor/android": "6.2.1"
+  }
+}
