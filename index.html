@@ -1,87 +1,78 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#111111"><meta name="description" content="AltınOva Resmi futbol kulübü yönetim uygulaması">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
-<title>AltınOva Resmi</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>AltınOva FK | Resmi</title>
 <style>
-:root{--bg:#101012;--panel:#1b1b20;--panel2:#24242a;--red:#d62828;--gold:#f2c230;--muted:#a8a8b0;--white:#f8f8fa}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:15px system-ui,-apple-system,Segoe UI,sans-serif;padding-bottom:88px}
-header{padding:22px 18px 16px;background:linear-gradient(130deg,#181818,#3a1111);border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:4}
-.brand{display:flex;align-items:center;gap:12px}.crest{width:48px;height:54px;background:var(--gold);color:#111;clip-path:polygon(8% 0,92% 0,85% 78%,50% 100%,15% 78%);display:grid;place-items:center;font-weight:1000;font-size:22px}
-h1{font-size:19px;margin:0;letter-spacing:.5px}header small{color:var(--gold);font-weight:700;letter-spacing:1.3px}
-main{max-width:760px;margin:auto;padding:16px}.hero{padding:18px;border-radius:18px;background:linear-gradient(135deg,#4a1111,#19191d);border:1px solid #713030;margin-bottom:15px}
-.hero h2{font-size:23px;margin:4px 0}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:1.5px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat,.card{background:var(--panel);border:1px solid #303038;border-radius:14px;padding:14px}.stat strong{display:block;font-size:25px;color:var(--gold)}.stat span,.muted{color:var(--muted);font-size:12px}
-h3{font-size:16px;margin:22px 0 10px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.list{display:grid;gap:9px}
-nav{position:fixed;bottom:0;left:0;right:0;background:#18181c;border-top:1px solid #36363c;display:flex;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom));z-index:5}
-nav button{background:none;border:0;color:#aaa;display:grid;gap:3px;justify-items:center;font-size:10px;padding:3px}nav button.active{color:var(--gold)}nav b{font-size:18px}
-button,.btn{border:0;border-radius:10px;padding:11px 14px;background:var(--red);color:white;font-weight:750;cursor:pointer}.btn.secondary,button.secondary{background:#35353c}.btn.gold{background:var(--gold);color:#171717}
-input,select,textarea{width:100%;background:#111115;border:1px solid #41414a;border-radius:9px;padding:11px;color:white;font:inherit;margin:5px 0 10px}
-label{font-size:12px;color:var(--muted)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.full{grid-column:1/-1}
-.pill{font-size:11px;padding:5px 8px;border-radius:20px;background:#34343b;color:var(--gold)}.positive{color:#7fdb9a}.negative{color:#ff9292}
-table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:10px 5px;border-bottom:1px solid #34343a}th{color:var(--muted)}tr:first-child td{color:var(--gold)}
-.empty{text-align:center;color:var(--muted);padding:20px}.hidden{display:none!important}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.item-title{font-weight:750}.smallbtn{padding:6px 9px;font-size:11px;background:#37373e}.danger{background:#672323}
-</style></head>
+:root{--red:#d71920;--gold:#f3c735;--black:#101010;--panel:#1c1c1c;--line:#383838}
+*{box-sizing:border-box}body{margin:0;background:var(--black);color:#fff;font-family:Arial,sans-serif}
+header{background:linear-gradient(120deg,#111 48%,#541014);padding:28px 16px 24px;text-align:center;border-bottom:4px solid var(--gold)}
+.logo{width:86px;height:86px;margin:auto auto 12px;border:3px solid var(--gold);background:linear-gradient(145deg,#d71920 0 50%,#111 50%);clip-path:polygon(8% 0,92% 0,88% 72%,50% 100%,12% 72%);display:grid;place-items:center;font-weight:900;font-size:25px;text-shadow:0 2px 4px #000}
+h1{margin:0;font-size:27px;letter-spacing:2px}header p{margin:7px 0 0;color:#ddd}
+nav{display:flex;gap:7px;overflow:auto;padding:11px;background:#171717;position:sticky;top:0;z-index:3}
+nav button{flex:1;min-width:max-content;border:1px solid #555;border-radius:8px;padding:11px 13px;background:#292929;color:#fff;font-weight:bold}
+nav button.active,.primary{background:var(--red);border-color:var(--gold);color:white}
+main{max-width:950px;margin:auto;padding:17px}.page{display:none}.page.active{display:block}
+h2{color:var(--gold);margin:8px 0 15px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:11px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;margin-bottom:12px}
+.stat{font-size:29px;font-weight:900;color:var(--gold);margin-top:7px}.muted{font-size:13px;color:#aaa}
+input,select{width:100%;padding:12px;margin:6px 0 12px;border-radius:8px;border:1px solid #555;background:#111;color:white}
+label{font-size:13px;color:#ddd}.primary,.secondary{padding:11px 14px;border-radius:8px;font-weight:bold;border:1px solid var(--gold)}
+.secondary{background:#333;color:#fff;border-color:#555}.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #333}
+.tag{color:var(--gold);font-size:12px}.empty{text-align:center;color:#aaa;padding:20px}
+.hero{padding:20px;border-radius:13px;background:linear-gradient(120deg,#4d0d10,#171717);border:1px solid #7d2528;margin-bottom:14px}
+footer{text-align:center;color:#888;padding:25px;font-size:12px}
+</style>
+</head>
 <body>
-<header><div class="brand"><div class="crest">A</div><div><h1>ALTINOVA RESMİ</h1><small>KULÜP YÖNETİM MERKEZİ</small></div></div></header>
-<main id="app"></main>
-<nav id="nav">
-<button data-tab="home" class="active"><b>⌂</b>Ana Sayfa</button>
-<button data-tab="matches"><b>⚽</b>Maçlar</button>
-<button data-tab="transfers"><b>⇄</b>Transfer</button>
-<button data-tab="squad"><b>♟</b>Kadro</button>
-<button data-tab="more"><b>☰</b>Diğer</button>
+<header>
+<div class="logo" aria-label="AltınOva FK logo alanı">AÖ</div>
+<h1>ALTINOVA FK</h1><p>Resmî Kulüp Sitesi</p>
+</header>
+<nav>
+<button class="active" data-page="home">Ana Sayfa</button>
+<button data-page="squad">Kadro</button>
+<button data-page="matches">Maçlar</button>
+<button data-page="stats">İstatistikler</button>
+<button data-page="trophies">Kupalar</button>
 </nav>
+<main>
+<section id="home" class="page active">
+<div class="hero"><h2>Birlikte daha güçlüyüz!</h2><p>AltınOva FK'nın resmî dijital merkezine hoş geldin.</p></div>
+<div class="grid">
+<div class="card"><div class="muted">Oyuncu</div><div class="stat" id="homePlayers">0</div></div>
+<div class="card"><div class="muted">Maç</div><div class="stat" id="homeMatches">0</div></div>
+<div class="card"><div class="muted">Galibiyet</div><div class="stat" id="homeWins">0</div></div>
+<div class="card"><div class="muted">Atılan gol</div><div class="stat" id="homeGoals">0</div></div>
+</div>
+<div class="card"><h3>Kulüp renkleri</h3><p>🔴 Kırmızı &nbsp; ⚫ Siyah &nbsp; 🟡 Sarı</p><p class="muted">Kadro ve maç bilgilerini ilgili bölümlerden ekleyebilirsin.</p></div>
+</section>
+<section id="squad" class="page"><h2>Takım Kadrosu</h2>
+<div class="card"><h3>Oyuncu ekle</h3><label>Adı soyadı</label><input id="playerName" placeholder="Oyuncu adı"><label>Forma numarası</label><input id="playerNo" type="number" min="1" max="99" placeholder="10"><label>Mevki</label><select id="playerPos"><option>Kaleci</option><option>Defans</option><option>Orta saha</option><option>Forvet</option></select><button class="primary" onclick="addPlayer()">Oyuncuyu kaydet</button></div>
+<div class="card"><h3>Oyuncular</h3><div id="playersList" class="empty">Henüz oyuncu eklenmedi.</div></div></section>
+<section id="matches" class="page"><h2>Maçlar ve Sonuçlar</h2>
+<div class="card"><h3>Maç ekle</h3><label>Rakip takım</label><input id="opponent" placeholder="Rakip takım"><div class="grid"><div><label>AltınOva gol</label><input id="ourScore" type="number" min="0" value="0"></div><div><label>Rakip gol</label><input id="theirScore" type="number" min="0" value="0"></div></div><label>Maç tarihi</label><input id="matchDate" type="date"><button class="primary" onclick="addMatch()">Maçı kaydet</button></div>
+<div class="card"><h3>Maç geçmişi</h3><div id="matchesList" class="empty">Henüz maç eklenmedi.</div></div></section>
+<section id="stats" class="page"><h2>Sezon İstatistikleri</h2><div class="grid">
+<div class="card"><div class="muted">Galibiyet</div><div class="stat" id="wins">0</div></div><div class="card"><div class="muted">Beraberlik</div><div class="stat" id="draws">0</div></div><div class="card"><div class="muted">Mağlubiyet</div><div class="stat" id="losses">0</div></div><div class="card"><div class="muted">Averaj</div><div class="stat" id="difference">0</div></div></div></section>
+<section id="trophies" class="page"><h2>Kupa ve Şampiyonluklar</h2><div class="card"><h3>🏆 Kulüp başarıları</h3><p class="muted">Kazandığınız kupaları buraya ekleyip kulüp tarihçenizi oluşturabilirsiniz.</p><label>Kupa / başarı adı</label><input id="trophyName" placeholder="Örn. Lig Şampiyonluğu"><label>Yıl</label><input id="trophyYear" placeholder="2026"><button class="primary" onclick="addTrophy()">Başarı ekle</button><div id="trophyList" class="empty">Henüz başarı eklenmedi.</div></div></section>
+</main><footer>© AltınOva FK · Resmî Kulüp Sitesi</footer>
 <script>
-const defaults={club:"AltınOva FK",season:"2026/27",stats:{played:25,wins:18,draws:4,losses:3,goalsFor:52,goalsAgainst:19,points:58,trophies:3},budget:50000000,spent:12000000,income:5000000,
-matches:[{opponent:"Sakarya FK",date:"2026-12-13",home:true,score:"2-1",status:"Bitti"},{opponent:"İstanbul FK",date:"2026-12-20",home:false,score:"",status:"Yaklaşan"}],
-transfers:[{name:"Yeni yıldız transfer",direction:"Gelen",fee:"€5M",date:"2026-12-01"}],
-news:[{title:"AltınOva FK yeni sezona hazır!",body:"Kulübümüz yeni hedefleri için çalışmalarını sürdürüyor.",date:"2026-12-13"}],
-squad:[{name:"Oyuncu 1",position:"Kaleci",number:1},{name:"Oyuncu 2",position:"Defans",number:4},{name:"Oyuncu 3",position:"Orta saha",number:8},{name:"Oyuncu 4",position:"Forvet",number:9}],
-standings:[{name:"AltınOva FK",p:25,w:18,d:4,l:3,gf:52,ga:19,pts:58},{name:"Sakarya FK",p:25,w:17,d:3,l:5,gf:48,ga:23,pts:54},{name:"İstanbul FK",p:25,w:15,d:5,l:5,gf:44,ga:25,pts:50},{name:"Anadolu FK",p:25,w:13,d:5,l:7,gf:39,ga:29,pts:44}]};
-let db;try{db=JSON.parse(localStorage.getItem("altinova-db"))||structuredClone(defaults)}catch{db=JSON.parse(JSON.stringify(defaults))}
-let tab="home";
-const save=()=>localStorage.setItem("altinova-db",JSON.stringify(db));
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const money=n=>Number(n||0).toLocaleString("tr-TR")+" €";
-function card(title,sub="",right=""){return `<div class="card"><div class="row"><div><div class="item-title">${esc(title)}</div><div class="muted">${esc(sub)}</div></div>${right}</div></div>`}
-function home(){return `<section class="hero"><div class="eyebrow">${esc(db.season)} SEZONU</div><h2>${esc(db.club)}</h2><div class="muted">Birlikte zirveye!</div></section>
-<div class="grid">${[["Puan",db.stats.points],["Galibiyet",db.stats.wins],["Atılan gol",db.stats.goalsFor],["Kupa",db.stats.trophies]].map(x=>`<div class="stat"><strong>${esc(x[1])}</strong><span>${x[0]}</span></div>`).join("")}</div>
-<h3>Sonraki maç</h3>${db.matches.filter(m=>m.status==="Yaklaşan").slice(0,1).map(m=>card(db.club+" – "+m.opponent,m.date,"<span class='pill'>Yaklaşan</span>")).join("")||`<div class="card muted">Yaklaşan maç eklenmemiş.</div>`}
-<h3>Son kulüp haberleri</h3>${db.news.slice(0,2).map(n=>card(n.title,n.date)).join("")||`<div class="card empty">Henüz haber yok.</div>`}
-<h3>Hızlı erişim</h3><div class="grid"><button onclick="go('transfers')">Transfer ekle</button><button class="secondary" onclick="go('news')">Haber yayınla</button></div>`}
-function matches(){return `<div class="sectionhead"><h3>Maç takvimi</h3><button onclick="formMatch()">+ Maç ekle</button></div><div class="list">${db.matches.map((m,i)=>`<div class="card"><div class="row"><b>${esc(m.home?db.club:m.opponent)} ${m.score?esc(m.score):"vs"} ${esc(m.home?m.opponent:db.club)}</b><span class="pill">${esc(m.status)}</span></div><div class="muted">${esc(m.date)}</div><button class="smallbtn danger" onclick="del('matches',${i})">Sil</button></div>`).join("")||'<div class="empty">Maç bulunmuyor.</div>'}</div>`}
-function transfers(){return `<div class="sectionhead"><h3>Transfer merkezi</h3><button onclick="formTransfer()">+ Transfer</button></div><div class="card"><div class="muted">Kalan transfer bütçesi</div><strong style="font-size:24px;color:var(--gold)">${money(db.budget-db.spent+db.income)}</strong></div><h3>Transfer geçmişi</h3><div class="list">${db.transfers.map((t,i)=>`<div class="card"><div class="row"><b>${esc(t.name)}</b><span class="pill">${esc(t.direction)}</span></div><div class="muted">${esc(t.date)} · ${esc(t.fee)}</div><button class="smallbtn danger" onclick="del('transfers',${i})">Sil</button></div>`).join("")||'<div class="empty">Transfer yok.</div>'}</div>`}
-function squad(){return `<div class="sectionhead"><h3>Futbolcu kadrosu</h3><button onclick="formPlayer()">+ Oyuncu</button></div><div class="list">${db.squad.map((p,i)=>`<div class="card row"><div><b>${esc(p.name)}</b><div class="muted">${esc(p.position)} · #${esc(p.number)}</div></div><button class="smallbtn danger" onclick="del('squad',${i})">Sil</button></div>`).join("")||'<div class="empty">Kadro boş.</div>'}</div>`}
-function more(){return `<div class="list">
-${card("📰 Kulüp haberleri","Haber ekle / sil",'<button onclick="go(\\'news\\')">Aç</button>')}
-${card("🏆 Lig tablosu","Puan durumunu düzenle",'<button onclick="go(\\'league\\')">Aç</button>')}
-${card("📊 İstatistikler","Kulüp performansını güncelle",'<button onclick="go(\\'stats\\')">Aç</button>')}
-${card("💰 Bütçe","Gelir ve gider takibi",'<button onclick="go(\\'budget\\')">Aç</button>')}
-${card("⚙️ Ayarlar","Verileri dışa aktar / sıfırla",'<button onclick="go(\\'settings\\')">Aç</button>')}
-</div>`}
-function league(){return `<div class="sectionhead"><h3>Lig tablosu</h3><button onclick="formTeam()">+ Takım</button></div><div class="card"><table><thead><tr><th># Takım</th><th>O</th><th>G</th><th>B</th><th>M</th><th>P</th></tr></thead><tbody>${db.standings.sort((a,b)=>b.pts-a.pts).map((t,i)=>`<tr><td>${i+1}. ${esc(t.name)}</td><td>${t.p}</td><td>${t.w}</td><td>${t.d}</td><td>${t.l}</td><td><b>${t.pts}</b></td></tr>`).join("")}</tbody></table></div>`}
-function news(){return `<div class="sectionhead"><h3>Kulüp haberleri</h3><button onclick="formNews()">+ Haber</button></div><div class="list">${db.news.map((n,i)=>`<div class="card"><b>${esc(n.title)}</b><p class="muted">${esc(n.body)}</p><div class="row"><span class="muted">${esc(n.date)}</span><button class="smallbtn danger" onclick="del('news',${i})">Sil</button></div></div>`).join("")||'<div class="empty">Henüz haber yok.</div>'}</div>`}
-function stats(){return `<h3>Kulüp istatistikleri</h3><form onsubmit="saveStats(event)" class="card formgrid">${Object.entries({played:"Oynanan maç",wins:"Galibiyet",draws:"Beraberlik",losses:"Mağlubiyet",goalsFor:"Atılan gol",goalsAgainst:"Yenilen gol",points:"Puan",trophies:"Kupa"}).map(([k,l])=>`<label>${l}<input name="${k}" type="number" min="0" value="${db.stats[k]}"></label>`).join("")}<button class="full">Kaydet</button></form>`}
-function budget(){return `<h3>Transfer bütçesi</h3><form class="card" onsubmit="saveBudget(event)"><label>Toplam bütçe (€)<input name="budget" type="number" value="${db.budget}"></label><label>Harcanan (€)<input name="spent" type="number" value="${db.spent}"></label><label>Gelir (€)<input name="income" type="number" value="${db.income}"></label><button>Kaydet</button></form><div class="card">Kalan bütçe: <b style="color:var(--gold)">${money(db.budget-db.spent+db.income)}</b></div>`}
-function settings(){return `<h3>Ayarlar ve yedekleme</h3><div class="card list"><button onclick="exportData()">Verileri yedekle (JSON)</button><label class="btn secondary" style="text-align:center">Yedek yükle<input type="file" accept="application/json" hidden onchange="importData(event)"></label><button class="danger" onclick="if(confirm('Tüm kayıtlar silinsin mi?')){db=JSON.parse(JSON.stringify(defaults));save();render()}">Verileri sıfırla</button><p class="muted">Kayıtlar bu cihazın tarayıcısında saklanır. Uygulamayı silmeden önce yedek al.</p></div>`}
-function render(){let views={home,matches,transfers,squad,more,league,news,stats,budget,settings};document.getElementById("app").innerHTML=(views[tab]||home)();document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===(["league","news","stats","budget","settings"].includes(tab)?"more":tab)));}
-function go(t){tab=t;render();window.scrollTo(0,0)}
-document.getElementById("nav").addEventListener("click",e=>{let b=e.target.closest("button[data-tab]");if(b)go(b.dataset.tab)});
-function del(k,i){db[k].splice(i,1);save();render()}
-function modal(title,fields,callback){let box=document.createElement("div");box.style.cssText="position:fixed;inset:0;background:#000b;z-index:10;display:grid;place-items:center;padding:18px";box.innerHTML=`<form class="card" style="width:min(100%,430px)" id="modal"><div class="sectionhead"><h3>${title}</h3><button type="button" class="secondary" id="close">✕</button></div>${fields}<button class="full">Kaydet</button></form>`;document.body.append(box);box.querySelector("#close").onclick=()=>box.remove();box.querySelector("form").onsubmit=e=>{e.preventDefault();callback(new FormData(e.target));box.remove();save();render()}}
-function formMatch(){modal("Maç ekle",`<label>Rakip<input name="opponent" required></label><label>Tarih<input name="date" type="date" required></label><label>Ev sahibi<select name="home"><option value="true">AltınOva FK</option><option value="false">Rakip takım</option></select></label><label>Skor (isteğe bağlı)<input name="score"></label><label>Durum<select name="status"><option>Yaklaşan</option><option>Bitti</option></select></label>`,f=>db.matches.push({opponent:f.get("opponent"),date:f.get("date"),home:f.get("home")==="true",score:f.get("score"),status:f.get("status")}))}
-function formTransfer(){modal("Transfer kaydı",`<label>Futbolcu<input name="name" required></label><label>Yön<select name="direction"><option>Gelen</option><option>Giden</option></select></label><label>Bonservis / ücret<input name="fee"></label><label>Tarih<input name="date" type="date"></label>`,f=>db.transfers.unshift(Object.fromEntries(["name","direction","fee","date"].map(k=>[k,f.get(k)]))))}
-function formPlayer(){modal("Futbolcu ekle",`<label>Ad soyad<input name="name" required></label><label>Mevki<select name="position"><option>Kaleci</option><option>Defans</option><option>Orta saha</option><option>Forvet</option></select></label><label>Forma numarası<input name="number" type="number" min="1" max="99"></label>`,f=>db.squad.push({name:f.get("name"),position:f.get("position"),number:f.get("number")}))}
-function formNews(){modal("Haber yayınla",`<label>Başlık<input name="title" required></label><label>Haber metni<textarea name="body"></textarea></label><label>Tarih<input name="date" type="date"></label>`,f=>db.news.unshift({title:f.get("title"),body:f.get("body"),date:f.get("date")}))}
-function formTeam(){modal("Lig takımı ekle",`<label>Takım adı<input name="name" required></label><label>Oynanan maç<input name="p" type="number" value="0"></label><label>Galibiyet<input name="w" type="number" value="0"></label><label>Beraberlik<input name="d" type="number" value="0"></label><label>Mağlubiyet<input name="l" type="number" value="0"></label><label>Atılan gol<input name="gf" type="number" value="0"></label><label>Yenilen gol<input name="ga" type="number" value="0"></label><label>Puan<input name="pts" type="number" value="0"></label>`,f=>db.standings.push(Object.fromEntries(["name","p","w","d","l","gf","ga","pts"].map(k=>[k,k==="name"?f.get(k):Number(f.get(k))]))))}
-function saveStats(e){e.preventDefault();for(let [k,v] of new FormData(e.target))db.stats[k]=Number(v);save();render()}
-function saveBudget(e){e.preventDefault();let f=new FormData(e.target);["budget","spent","income"].forEach(k=>db[k]=Number(f.get(k)));save();render()}
-function exportData(){let a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:"application/json"}));a.href=u;a.download="altinova-yedek.json";a.click();URL.revokeObjectURL(u)}
-function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{db=JSON.parse(r.result);save();render();alert("Yedek yüklendi.")}catch{alert("Dosya okunamadı.")}};r.readAsText(f)}
-if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+const get=k=>JSON.parse(localStorage.getItem(k)||"[]"),put=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.getElementById(b.dataset.page).classList.add("active")});
+function safe(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function addPlayer(){let name=playerName.value.trim(),no=playerNo.value;if(!name||!no){alert("Oyuncu adı ve forma numarası gerekli.");return}let a=get("players");a.push({name,no,pos:playerPos.value});put("players",a);playerName.value="";playerNo.value="";render()}
+function delPlayer(i){let a=get("players");a.splice(i,1);put("players",a);render()}
+function addMatch(){let opponent=document.getElementById("opponent").value.trim();if(!opponent){alert("Rakip takım adını yaz.");return}let a=get("matches");a.unshift({opponent,us:Number(ourScore.value),them:Number(theirScore.value),date:matchDate.value});put("matches",a);document.getElementById("opponent").value="";render()}
+function delMatch(i){let a=get("matches");a.splice(i,1);put("matches",a);render()}
+function addTrophy(){let name=trophyName.value.trim(),year=trophyYear.value.trim();if(!name){alert("Başarı adını yaz.");return}let a=get("trophies");a.push({name,year});put("trophies",a);trophyName.value="";trophyYear.value="";render()}
+function delTrophy(i){let a=get("trophies");a.splice(i,1);put("trophies",a);render()}
+function render(){let p=get("players"),m=get("matches"),t=get("trophies"),w=m.filter(x=>x.us>x.them).length,d=m.filter(x=>x.us===x.them).length,l=m.filter(x=>x.us<x.them).length,g=m.reduce((s,x)=>s+x.us,0),av=m.reduce((s,x)=>s+x.us-x.them,0);
+document.getElementById("playersList").innerHTML=p.length?p.map((x,i)=>`<div class="item"><span><b>${safe(x.name)}</b> <span class="tag">#${safe(x.no)} · ${safe(x.pos)}</span></span><button class="secondary" onclick="delPlayer(${i})">Sil</button></div>`).join(""):'<div class="empty">Henüz oyuncu eklenmedi.</div>';
+document.getElementById("matchesList").innerHTML=m.length?m.map((x,i)=>`<div class="item"><span><b>AltınOva ${x.us} - ${x.them} ${safe(x.opponent)}</b><div class="muted">${safe(x.date||"Tarih belirtilmedi")}</div></span><button class="secondary" onclick="delMatch(${i})">Sil</button></div>`).join(""):'<div class="empty">Henüz maç eklenmedi.</div>';
+document.getElementById("trophyList").innerHTML=t.length?t.map((x,i)=>`<div class="item"><span>🏆 <b>${safe(x.name)}</b> <span class="tag">${safe(x.year)}</span></span><button class="secondary" onclick="delTrophy(${i})">Sil</button></div>`).join(""):'<div class="empty">Henüz başarı eklenmedi.</div>';
+homePlayers.textContent=p.length;homeMatches.textContent=m.length;homeWins.textContent=w;homeGoals.textContent=g;wins.textContent=w;draws.textContent=d;losses.textContent=l;difference.textContent=av>0?"+"+av:av}
 render();
 </script></body></html>
