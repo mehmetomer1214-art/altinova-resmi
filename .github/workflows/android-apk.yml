@@ -39,7 +39,10 @@ jobs:
       - name: Generate Android project
         run: npx cap add android
 
-      - name: Create AltınOva launcher icons
+      - name: Sync app
+        run: npx cap sync android
+
+      - name: Force AltınOva launcher icons
         run: |
           sudo apt-get update
           sudo apt-get install -y imagemagick
@@ -49,7 +52,11 @@ jobs:
             convert -background none assets/altinova-app-icon.svg -resize ${2}x${2} android/app/src/main/res/mipmap-$1/ic_launcher.png
             cp android/app/src/main/res/mipmap-$1/ic_launcher.png android/app/src/main/res/mipmap-$1/ic_launcher_round.png
           done
-
+          # Remove adaptive-icon XML overrides so Android uses the replaced density PNGs.
+          rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+          rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+          # Also replace any legacy drawable launcher icons if present.
+          find android/app/src/main/res -type f \( -name 'ic_launcher.png' -o -name 'ic_launcher_round.png' \) -path '*/drawable*/*' -delete
       - name: Sync app
         run: npx cap sync android
 
