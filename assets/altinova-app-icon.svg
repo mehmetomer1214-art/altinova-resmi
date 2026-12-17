@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff06a"/><stop offset=".45" stop-color="#d99a00"/><stop offset="1" stop-color="#8b5200"/></linearGradient><path id="ring" d="M 75,270 A 181,181 0 1,1 437,270"/></defs>
+<rect width="512" height="512" rx="90" fill="#fff"/>
+<path d="M256 7 L279 72 L347 72 L292 112 L313 179 L256 138 L199 179 L220 112 L165 72 L233 72 Z" fill="url(#g)" stroke="#986000" stroke-width="4"/>
+<circle cx="256" cy="300" r="190" fill="#d71920" stroke="url(#g)" stroke-width="13"/>
+<circle cx="256" cy="300" r="151" fill="#fff" stroke="url(#g)" stroke-width="8"/>
+<text fill="#fff" font-family="Georgia,serif" font-size="28" font-weight="bold" letter-spacing="2"><textPath href="#ring" startOffset="7%">ALTINOVA FUTBOL KULÜBÜ</textPath></text>
+<g fill="#111" stroke="#111" stroke-linejoin="round">
+<path d="M252 203 L226 186 L205 193 L225 211 L194 207 L165 224 L207 226 L175 244 L132 248 L178 262 L211 251 L231 237 L246 252 L256 278 L266 252 L281 237 L301 251 L334 262 L380 248 L337 244 L307 226 L349 224 L320 207 L289 211 L307 193 L286 186 L260 203 Z"/>
+<path d="M246 238 C224 262 213 304 184 348 L211 339 L235 301 L229 365 L256 395 L283 365 L277 301 L301 339 L328 348 C299 304 288 262 266 238 Z"/>
+<path d="M238 260 L211 280 L186 310 L215 299 L236 286 Z M274 260 L301 280 L326 310 L297 299 L276 286 Z"/>
+<path d="M244 389 L223 415 L245 409 L256 429 L267 409 L289 415 L268 389 Z"/>
+<path d="M241 210 L229 195 L246 199 L256 190 L266 199 L283 195 L271 210 Z"/>
+</g>
+<text x="256" y="476" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="38" font-weight="bold">2026</text>
+<circle cx="91" cy="300" r="7" fill="#fff"/><circle cx="421" cy="300" r="7" fill="#fff"/>
+</svg>
