@@ -5,7 +5,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'index.html'\n      - 'notifications.js'
+      - 'index.html'
+      - 'notifications.js'
       - 'package.json'
       - 'capacitor.config.json'
       - '.github/workflows/android-apk.yml'
@@ -34,7 +35,8 @@ jobs:
       - name: Prepare web app
         run: |
           mkdir -p www
-          cp index.html www/index.html\n          npx esbuild notifications.js --bundle --format=iife --outfile=www/notifications.js
+          cp index.html www/index.html
+          npx esbuild notifications.js --bundle --format=iife --outfile=www/notifications.js
 
       - name: Generate Android project
         run: npx cap add android
