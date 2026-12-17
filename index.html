@@ -30,6 +30,7 @@ input,select{width:100%;padding:12px;margin:6px 0 12px;border-radius:8px;border:
 
 <section id="notifications" class="page"><h2>Bildirim Merkezi</h2><div class="notice">Bu ilk sürümde bildirimler bu telefona gönderilir. Uygulama kapalıyken de planlanan maç hatırlatmaları çalışabilir. Tüm kullanıcılara uzaktan bildirim göndermek için sonraki aşamada Firebase bağlantısı gerekir.</div><div class="card"><h3>Bildirim izni</h3><p id="notificationStatus" class="muted">Bildirim durumu kontrol ediliyor…</p><button class="primary" onclick="enableNotifications()">Bildirim iznini aç</button><button class="secondary" onclick="testNotification()">Test bildirimi gönder</button></div><div class="card"><h3>Maç hatırlatıcısı</h3><label>Rakip takım</label><input id="reminderOpponent" placeholder="Örn. Sakaryaspor"><label>Maç tarihi ve saati</label><input id="reminderDate" type="datetime-local"><button class="primary" onclick="scheduleMatchReminder()">Hatırlatıcı kur</button><div id="reminderResult" class="muted"></div></div></section>
 </main><footer>© AltınOva FK · Resmî Kulüp Uygulaması</footer>
+<script src="notifications.js"></script>
 <script>
 const get=k=>JSON.parse(localStorage.getItem("aofk_"+k)||"[]"),put=(k,v)=>localStorage.setItem("aofk_"+k,JSON.stringify(v));
 const $=id=>document.getElementById(id),val=id=>$(id).value.trim(),num=id=>Math.max(0,Number($(id).value)||0);
