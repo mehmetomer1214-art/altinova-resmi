@@ -8,13 +8,19 @@
 *{box-sizing:border-box}body{margin:0;background:var(--black);color:#fff;font-family:Arial,sans-serif}header{background:linear-gradient(120deg,#111 48%,#541014);padding:25px 16px;text-align:center;border-bottom:4px solid var(--gold)}.logo{position:relative;width:116px;height:116px;margin:0 auto 12px;border:4px solid #f3c735;border-radius:50%;background:#d71920;box-shadow:0 0 0 3px #8b5a00, inset 0 0 0 5px #f3c735;display:grid;place-items:center}.logo:before{content:"ALTINOVA FUTBOL KULÜBÜ · 2026";position:absolute;inset:8px;border:2px solid #f3c735;border-radius:50%;color:#fff;font-size:8px;font-weight:900;letter-spacing:.6px;display:flex;align-items:flex-start;justify-content:center;padding-top:5px;text-align:center}.logo:after{content:"🦅";position:absolute;inset:27px 0 0;display:grid;place-items:center;font-size:49px;filter:grayscale(1)}.logo-star{position:absolute;z-index:2;top:-28px;color:#f3c735;font-size:35px;text-shadow:0 1px 2px #8b5a00}h1{margin:0;font-size:26px;letter-spacing:2px}header p{margin:7px 0 0;color:#ddd}
 nav{display:flex;gap:7px;overflow:auto;padding:10px;background:#171717;position:sticky;top:0;z-index:5}nav button{flex:0 0 auto;border:1px solid #555;border-radius:8px;padding:11px 13px;background:#292929;color:#fff;font-weight:bold}nav button.active,.primary{background:var(--red);border-color:var(--gold);color:white}
 main{max-width:1000px;margin:auto;padding:16px}.page{display:none}.page.active{display:block}h2{color:var(--gold);margin:8px 0 15px}h3{margin:4px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:11px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;margin-bottom:12px}.stat{font-size:29px;font-weight:900;color:var(--gold);margin-top:7px}.muted{font-size:13px;color:#aaa}
-input,select{width:100%;padding:12px;margin:6px 0 12px;border-radius:8px;border:1px solid #555;background:#111;color:white}label{font-size:13px;color:#ddd}.primary,.secondary{padding:11px 14px;border-radius:8px;font-weight:bold;border:1px solid var(--gold);cursor:pointer}.secondary{background:#333;color:#fff;border-color:#555}.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #333}.tag{color:var(--gold);font-size:12px}.empty{text-align:center;color:#aaa;padding:18px}.hero{padding:20px;border-radius:13px;background:linear-gradient(120deg,#4d0d10,#171717);border:1px solid #7d2528;margin-bottom:14px}.player{display:flex;align-items:center;gap:12px}.avatar{width:58px;height:66px;object-fit:cover;border-radius:9px;background:#333;border:1px solid #555}.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#302323;color:#f3c735;font-size:11px}.news-filters{display:flex;gap:7px;overflow:auto;padding:4px 0 12px}.news-filters button{flex:0 0 auto;border:1px solid #555;border-radius:20px;padding:9px 12px;background:#292929;color:#fff;font-weight:bold}.news-filters button.active{background:var(--red);border-color:var(--gold)}.notice{background:#302323;border:1px solid #6a3434;padding:10px;border-radius:9px;color:#ddd;font-size:12px;margin-bottom:12px}footer{text-align:center;color:#888;padding:25px;font-size:12px}
+input,select{width:100%;padding:12px;margin:6px 0 12px;border-radius:8px;border:1px solid #555;background:#111;color:white}label{font-size:13px;color:#ddd}.primary,.secondary{padding:11px 14px;border-radius:8px;font-weight:bold;border:1px solid var(--gold);cursor:pointer}.secondary{background:#333;color:#fff;border-color:#555}.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #333}.tag{color:var(--gold);font-size:12px}.empty{text-align:center;color:#aaa;padding:18px}.hero{padding:20px;border-radius:13px;background:linear-gradient(120deg,#4d0d10,#171717);border:1px solid #7d2528;margin-bottom:14px}.player{display:flex;align-items:center;gap:12px}.avatar{width:58px;height:66px;object-fit:cover;border-radius:9px;background:#333;border:1px solid #555}.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#302323;color:#f3c735;font-size:11px}.news-filters{display:flex;gap:7px;overflow:auto;padding:4px 0 12px}.news-filters button{flex:0 0 auto;border:1px solid #555;border-radius:20px;padding:9px 12px;background:#292929;color:#fff;font-weight:bold}.news-filters button.active{background:var(--red);border-color:var(--gold)}.notice{background:#302323;border:1px solid #6a3434;padding:10px;border-radius:9px;color:#ddd;font-size:12px;margin-bottom:12px}body:not(.admin) .admin-only{display:none!important}.auth-panel{max-width:1000px;margin:14px auto 0;padding:14px;background:#1c1c1c;border:1px solid #555;border-radius:12px}.auth-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}@media(max-width:520px){.auth-row{grid-template-columns:1fr}}footer{text-align:center;color:#888;padding:25px;font-size:12px}
 </style></head>
 <body>
 <header><div class="logo" aria-label="AltınOva Futbol Kulübü logosu"><span class="logo-star">★</span></div><h1>ALTINOVA FK</h1><p>Resmî Kulüp Uygulaması</p></header>
 <nav>
 <button class="active" data-page="home">Ana Sayfa</button><button data-page="squad">Kadro</button><button data-page="matches">Maçlar</button><button data-page="stats">İstatistikler</button><button data-page="transfers">Transferler</button><button data-page="news">Haberler</button><button data-page="league">Lig Tablosu</button><button data-page="budget">Bütçe</button><button data-page="trophies">Kupalar</button><button data-page="notifications">Bildirimler</button>
 </nav>
+<section class="auth-panel">
+<h3>Yönetici Girişi</h3>
+<p id="cloudStatus" class="muted">Ortak kulüp verileri bağlanıyor…</p>
+<div id="loginArea"><div class="auth-row"><input id="adminEmail" type="email" autocomplete="username" placeholder="Yönetici e-posta adresi"><input id="adminPassword" type="password" autocomplete="current-password" placeholder="Şifre"></div><button class="primary" id="loginButton" type="button">Yönetici girişi</button></div>
+<div id="logoutArea" style="display:none"><span id="adminIdentity" class="tag"></span> <button class="secondary" id="logoutButton" type="button">Çıkış yap</button></div>
+</section>
 <main>
 <section id="home" class="page active"><div class="hero"><h2>Birlikte daha güçlüyüz!</h2><p>AltınOva FK'nın resmî dijital merkezine hoş geldin.</p></div><div class="grid">
 <div class="card"><div class="muted">Oyuncu</div><div class="stat" id="homePlayers">0</div></div><div class="card"><div class="muted">Maç</div><div class="stat" id="homeMatches">0</div></div><div class="card"><div class="muted">Galibiyet</div><div class="stat" id="homeWins">0</div></div><div class="card"><div class="muted">Atılan gol</div><div class="stat" id="homeGoals">0</div></div></div>
@@ -32,11 +38,11 @@ input,select{width:100%;padding:12px;margin:6px 0 12px;border-radius:8px;border:
 </main><footer>© AltınOva FK · Resmî Kulüp Uygulaması</footer>
 <script src="notifications.js"></script>
 <script>
-const get=k=>JSON.parse(localStorage.getItem("aofk_"+k)||"[]"),put=(k,v)=>localStorage.setItem("aofk_"+k,JSON.stringify(v));
+const get=k=>JSON.parse(localStorage.getItem("aofk_"+k)||"[]"),put=(k,v)=>{if(window.AltinovaCloud&&!window.AltinovaCloud.isAdmin()){alert("Kayıt eklemek veya değiştirmek için yönetici girişi gerekli.");return}localStorage.setItem("aofk_"+k,JSON.stringify(v));if(window.AltinovaCloud)window.AltinovaCloud.save(k,v)};
 const $=id=>document.getElementById(id),val=id=>$(id).value.trim(),num=id=>Math.max(0,Number($(id).value)||0);
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));b.classList.add("active");$(b.dataset.page).classList.add("active")});
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function del(k,i){let a=get(k);a.splice(i,1);put(k,a);render()}
+function del(k,i){if(!window.AltinovaCloud?.isAdmin()){alert("Değişiklik yapmak için yönetici girişi gerekli.");return}let a=get(k);a.splice(i,1);put(k,a);render()}
 function addPlayer(){if(!val("playerName")||!val("playerNo"))return alert("Oyuncu adı ve forma numarası gerekli.");let a=get("players");a.push({name:val("playerName"),no:val("playerNo"),pos:$("playerPos").value,photo:val("playerPhoto"),goals:num("playerGoals"),assists:num("playerAssists"),matches:num("playerMatches")});put("players",a);["playerName","playerNo","playerPhoto"].forEach(x=>$(x).value="");render()}
 function addMatch(){if(!val("opponent"))return alert("Rakip takım adını yaz.");let a=get("matches");a.unshift({opponent:val("opponent"),us:num("ourScore"),them:num("theirScore"),date:$("matchDate").value});put("matches",a);$("opponent").value="";render()}
 function addTrophy(){if(!val("trophyName"))return alert("Başarı adını yaz.");let a=get("trophies");a.push({name:val("trophyName"),year:val("trophyYear")});put("trophies",a);$("trophyName").value="";$("trophyYear").value="";render()}
@@ -48,7 +54,7 @@ const money=n=>"₺"+Number(n).toLocaleString("tr-TR");
 async function enableNotifications(){if(!window.AltinovaNotifications){$("notificationStatus").textContent="Bildirim modülü yüklenemedi. Uygulamayı güncelle.";return}const s=await window.AltinovaNotifications.enable();$("notificationStatus").textContent=s==="granted"?"Bildirim izni açık.":"Bildirim izni verilmedi veya bu cihaz desteklemiyor."}
 async function testNotification(){if(!window.AltinovaNotifications){alert("Bildirim modülü yüklenemedi.");return}const ok=await window.AltinovaNotifications.send("AltınOva FK","Bildirimler hazır! 🏆");alert(ok?"Test bildirimi gönderildi.":"Bildirim gönderilemedi. Önce izin ver.");}
 async function scheduleMatchReminder(){const opponent=val("reminderOpponent"),date=$("reminderDate").value;if(!opponent||!date){alert("Rakip takım ve maç tarihini gir.");return}const at=new Date(date);if(Number.isNaN(at.getTime())||at.getTime()<=Date.now()){alert("Gelecekte bir tarih ve saat seç.");return}if(!window.AltinovaNotifications){alert("Bildirim modülü yüklenemedi.");return}const ok=await window.AltinovaNotifications.schedule("Maç zamanı yaklaşıyor! ⚽","AltınOva FK - "+opponent+" maçı için hazırlık zamanı.",new Date(at.getTime()-60*60*1000));$("reminderResult").textContent=ok?"Maçtan 1 saat önce hatırlatıcı kuruldu.":"Hatırlatıcı kurulamadı. Bildirim iznini kontrol et.";if(ok){$("reminderOpponent").value="";$("reminderDate").value="";}}
-function renderNews(){let all=get("news"),shown=activeNewsCategory==="Tüm Haberler"?all:all.filter(x=>(x.category||"Kulüp Haberleri")===activeNewsCategory);$("newsList").innerHTML=shown.length?shown.map(x=>{let i=all.indexOf(x);return '<div class="card"><span class="pill">'+esc(x.category||"Kulüp Haberleri")+'</span><div class="muted">'+esc(x.date)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.body)+'</p><button class="secondary" onclick="del(&quot;news&quot;,'+i+')">Haberi sil</button></div>'}).join(""):'<div class="empty">Bu kategoride henüz haber yok.</div>'}
+function renderNews(){let all=get("news"),shown=activeNewsCategory==="Tüm Haberler"?all:all.filter(x=>(x.category||"Kulüp Haberleri")===activeNewsCategory);$("newsList").innerHTML=shown.length?shown.map(x=>{let i=all.indexOf(x);return '<div class="card"><span class="pill">'+esc(x.category||"Kulüp Haberleri")+'</span><div class="muted">'+esc(x.date)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.body)+'</p><button class="secondary admin-only" onclick="del(&quot;news&quot;,'+i+')">Haberi sil</button></div>'}).join(""):'<div class="empty">Bu kategoride henüz haber yok.</div>'}
 function render(){let p=get("players"),m=get("matches"),t=get("trophies"),tr=get("transfers"),n=get("news"),le=get("league"),bu=get("budget"),w=m.filter(x=>x.us>x.them).length,d=m.filter(x=>x.us===x.them).length,l=m.filter(x=>x.us<x.them).length,g=m.reduce((s,x)=>s+x.us,0),against=m.reduce((s,x)=>s+x.them,0),av=g-against;
 $("playersList").innerHTML=p.length?p.map((x,i)=>'<div class="item"><div class="player">'+(x.photo?'<img class="avatar" src="'+esc(x.photo)+'" onerror="this.style.display=\'none\'">':'<div class="avatar" style="display:grid;place-items:center">⚽</div>')+'<span><b>'+esc(x.name)+'</b> <span class="tag">#'+esc(x.no)+' · '+esc(x.pos)+'</span><div class="muted">⚽ '+x.goals+' gol · 🎯 '+x.assists+' asist · 🏟️ '+x.matches+' maç</div></span></div><button class="secondary" onclick="del(\'players\','+i+')">Sil</button></div>').join(""):'<div class="empty">Henüz oyuncu eklenmedi.</div>';
 $("matchesList").innerHTML=m.length?m.map((x,i)=>'<div class="item"><span><b>AltınOva '+x.us+' - '+x.them+' '+esc(x.opponent)+'</b><div class="muted">'+esc(x.date||"Tarih belirtilmedi")+'</div></span><button class="secondary" onclick="del(\'matches\','+i+')">Sil</button></div>').join(""):'<div class="empty">Henüz maç eklenmedi.</div>';
@@ -62,4 +68,63 @@ $("budgetList").innerHTML=bu.length?bu.map((x,i)=>'<div class="item"><span>'+esc
 $("playerStats").innerHTML=p.length?p.slice().sort((a,b)=>b.goals-a.goals).map(x=>'<div class="item"><span>'+esc(x.name)+' <span class="tag">'+esc(x.pos)+'</span></span><b>'+x.goals+' gol · '+x.assists+' asist</b></div>').join(""):'<div class="empty">Oyuncu istatistiği bulunmuyor.</div>';
 $("homePlayers").textContent=p.length;$("homeMatches").textContent=m.length;$("homeWins").textContent=w;$("homeGoals").textContent=g;$("wins").textContent=w;$("draws").textContent=d;$("losses").textContent=l;$("difference").textContent=av>0?"+"+av:av;$("statGoals").textContent=g;$("conceded").textContent=against}
 render();
+window.render=render;
+document.querySelectorAll('button[onclick^="add"]').forEach(b=>b.closest('.card')?.classList.add('admin-only'));
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import { getDatabase, ref, onValue, set } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js";
+const firebaseConfig = {
+  apiKey: "AIzaSyC3W5aJ8Jk9K4qsoRYgCD1wfaWEWioN0U",
+  authDomain: "ovah-f911f.firebaseapp.com",
+  databaseURL: "https://ovah-f911f-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "ovah-f911f",
+  storageBucket: "ovah-f911f.firebasestorage.app",
+  messagingSenderId: "1023797017161",
+  appId: "1:1023797017161:web:e8f4922660fc9360f29d98"
+};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getDatabase(app),dataRef=ref(db,"appData");
+const keys=["players","matches","trophies","transfers","news","league","budget"];
+let cloudReady=false,cloudHasData=false;
+const status=document.getElementById("cloudStatus");
+function applyCloudData(data){
+  keys.forEach(k=>localStorage.setItem("aofk_"+k,JSON.stringify(Array.isArray(data?.[k])?data[k]:[])));
+  window.dispatchEvent(new Event("altinova-cloud-updated"));
+}
+window.addEventListener("altinova-cloud-updated",()=>{if(typeof window.render==="function")window.render()});
+window.AltinovaCloud={
+  isAdmin:()=>!!auth.currentUser,
+  save:async(key,value)=>{
+    if(!auth.currentUser){status.textContent="Sadece yönetici giriş yaptıktan sonra değişiklik yapabilir.";return false}
+    try{await set(ref(db,"appData/"+key),value);return true}
+    catch(e){console.error(e);status.textContent="Kaydedilemedi. Firebase kurallarını kontrol et.";return false}
+  }
+};
+onValue(dataRef,snap=>{
+  cloudReady=true;cloudHasData=snap.exists();
+  if(cloudHasData)applyCloudData(snap.val()||{});
+  status.textContent="Ortak kulüp verileri güncel. Herkes haberleri ve kayıtları görebilir.";
+},err=>{console.error(err);status.textContent="Ortak veriye bağlanılamadı. Firebase bağlantısını kontrol et."});
+document.getElementById("loginButton").addEventListener("click",async()=>{
+  const email=document.getElementById("adminEmail").value.trim(),password=document.getElementById("adminPassword").value;
+  if(!email||!password){alert("E-posta ve şifre gir.");return}
+  try{await signInWithEmailAndPassword(auth,email,password);document.getElementById("adminPassword").value=""}
+  catch(e){alert("Giriş başarısız. E-posta veya şifreyi kontrol et.");console.error(e)}
+});
+document.getElementById("logoutButton").addEventListener("click",()=>signOut(auth));
+onAuthStateChanged(auth,async user=>{
+  document.body.classList.toggle("admin",!!user);
+  document.getElementById("loginArea").style.display=user?"none":"block";
+  document.getElementById("logoutArea").style.display=user?"block":"none";
+  document.getElementById("adminIdentity").textContent=user?("Giriş yapıldı: "+user.email):"";
+  if(user){
+    status.textContent="Yönetici girişi başarılı. Ortak veriler eşitleniyor…";
+    if(cloudReady&&!cloudHasData){
+      const initial={};keys.forEach(k=>initial[k]=JSON.parse(localStorage.getItem("aofk_"+k)||"[]"));
+      try{await set(dataRef,initial);status.textContent="Mevcut kulüp kayıtların ortak sisteme aktarıldı."}
+      catch(e){console.error(e);status.textContent="İlk aktarım yapılamadı. Firebase yazma kurallarını kontrol et."}
+    }
+  }else if(cloudReady){status.textContent="Ziyaretçi modu: ortak haberleri ve kayıtları görüntülüyorsun."}
+});
 </script></body></html>
