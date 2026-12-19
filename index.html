@@ -68,6 +68,7 @@ $("budgetList").innerHTML=bu.length?bu.map((x,i)=>'<div class="item"><span>'+esc
 $("playerStats").innerHTML=p.length?p.slice().sort((a,b)=>b.goals-a.goals).map(x=>'<div class="item"><span>'+esc(x.name)+' <span class="tag">'+esc(x.pos)+'</span></span><b>'+x.goals+' gol · '+x.assists+' asist</b></div>').join(""):'<div class="empty">Oyuncu istatistiği bulunmuyor.</div>';
 $("homePlayers").textContent=p.length;$("homeMatches").textContent=m.length;$("homeWins").textContent=w;$("homeGoals").textContent=g;$("wins").textContent=w;$("draws").textContent=d;$("losses").textContent=l;$("difference").textContent=av>0?"+"+av:av;$("statGoals").textContent=g;$("conceded").textContent=against}
 render();
+window.render=render;
 document.querySelectorAll('button[onclick^="add"]').forEach(b=>b.closest('.card')?.classList.add('admin-only'));
 </script>
 <script type="module">
@@ -91,7 +92,7 @@ function applyCloudData(data){
   keys.forEach(k=>localStorage.setItem("aofk_"+k,JSON.stringify(Array.isArray(data?.[k])?data[k]:[])));
   window.dispatchEvent(new Event("altinova-cloud-updated"));
 }
-window.addEventListener("altinova-cloud-updated",()=>{if(typeof render==="function")render()});
+window.addEventListener("altinova-cloud-updated",()=>{if(typeof window.render==="function")window.render()});
 window.AltinovaCloud={
   isAdmin:()=>!!auth.currentUser,
   save:async(key,value)=>{
@@ -102,7 +103,7 @@ window.AltinovaCloud={
 };
 onValue(dataRef,snap=>{
   cloudReady=true;cloudHasData=snap.exists();
-  applyCloudData(snap.val()||{});
+  if(cloudHasData)applyCloudData(snap.val()||{});
   status.textContent="Ortak kulüp verileri güncel. Herkes haberleri ve kayıtları görebilir.";
 },err=>{console.error(err);status.textContent="Ortak veriye bağlanılamadı. Firebase bağlantısını kontrol et."});
 document.getElementById("loginButton").addEventListener("click",async()=>{
