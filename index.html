@@ -110,7 +110,7 @@ document.getElementById("loginButton").addEventListener("click",async()=>{
   const email=document.getElementById("adminEmail").value.trim(),password=document.getElementById("adminPassword").value;
   if(!email||!password){alert("E-posta ve şifre gir.");return}
   try{await signInWithEmailAndPassword(auth,email,password);document.getElementById("adminPassword").value=""}
-  catch(e){alert("Giriş başarısız. E-posta veya şifreyi kontrol et.");console.error(e)}
+  catch(e){const code=e?.code||"bilinmeyen-hata";const messages={"auth/invalid-credential":"E-posta veya şifre yanlış.","auth/user-not-found":"Bu e-posta ile kullanıcı bulunamadı.","auth/wrong-password":"Şifre yanlış.","auth/invalid-email":"E-posta biçimi hatalı.","auth/too-many-requests":"Çok fazla deneme yapıldı. Bir süre sonra tekrar dene.","auth/network-request-failed":"İnternet bağlantısı veya Firebase erişimi başarısız.","auth/operation-not-allowed":"Firebase Authentication içinde E-posta/Şifre girişi etkin değil."};alert((messages[code]||"Giriş hatası: "+code)+"\nFirebase hata kodu: "+code);console.error(e)}
 });
 document.getElementById("logoutButton").addEventListener("click",()=>signOut(auth));
 onAuthStateChanged(auth,async user=>{
